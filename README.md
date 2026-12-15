@@ -45,6 +45,6 @@ The optional Google Fonts import needs an internet connection. The system font f
 
 ## Links
 
-- Live site: [Add the published GitHub Pages URL here]
-- Demo video: [Add the recorded demo URL here]
-- Repository: [Add the GitHub repository URL here]
+- Live site: https://muhammadnehalahmad324.github.io/ExpireEye/
+- Demo video: https://drive.google.com/file/d/1NmwsonpF4GPAB0NSpQEQAa60Wv-Lt1Yz/view?usp=sharing
+- Repository: https://github.com/MuhammadNehalAhmad324/ExpireEye
